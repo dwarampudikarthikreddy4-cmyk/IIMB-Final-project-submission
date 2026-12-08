@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Custom Orders | Godavari Crust & Crumb</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Godavari <span>Crust & Crumb</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="catering.html">Catering & Events</a></li>
+        <li><a href="contact.html" class="active">Contact & Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>Start with an inquiry</h1>
+      <p>Planning a cake, saving a loaf or feeding a crowd? Share a few details and our team will call to work out the rest.</p>
+    </section>
+
+    <section class="container">
+      <div class="split-grid" style="align-items: start;">
+        <!-- Store Information -->
+        <div>
+          <h2 style="font-size: 1.9rem; margin-bottom: 1rem;">Visit Our Bakery & Café</h2>
+          <p style="color: var(--text-muted); margin-bottom: 1.8rem;">
+            Stop by our Main Road café for warm morning bakes and fresh filter coffee, or use the inquiry form to schedule a custom cake or event order.
+          </p>
+
+          <div class="card" style="padding: 1.5rem; margin-bottom: 1.2rem;">
+            <h3 style="margin-bottom: 0.4rem;">Store Address</h3>
+            <p>Main Road, Near Clock Tower, Bhimavaram, West Godavari, Andhra Pradesh 534201</p>
+          </div>
+
+          <div class="card" style="padding: 1.5rem; margin-bottom: 1.2rem;">
+            <h3 style="margin-bottom: 0.4rem;">Bakery & Café Hours</h3>
+            <p>Monday – Sunday: 7:30 AM to 9:30 PM<br />Fresh Sourdough Out of Oven: 7:30 AM & 4:30 PM</p>
+          </div>
+
+          <div class="card" style="padding: 1.5rem;">
+            <h3 style="margin-bottom: 0.4rem;">Phone & Email</h3>
+            <p>Phone / WhatsApp: +91 98480 12345<br />Email: orders@godavaricrust.in</p>
+          </div>
+        </div>
+
+        <!-- Interactive Form -->
+        <div class="form-box">
+          <h2 style="font-size: 1.65rem; margin-bottom: 1.2rem;">Place an Order Inquiry</h2>
+          <form id="order-form">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" required placeholder="e.g., Priya Sharma" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp Number *</label>
+              <input type="tel" id="phone" required placeholder="e.g., +91 98765 43210" />
+            </div>
+
+            <div class="form-group">
+              <label for="order-type">What would you like to order?</label>
+              <select id="order-type">
+                <option value="Custom Celebration Cake">Custom Celebration Cake</option>
+                <option value="Sourdough / Artisan Bread Pre-Order">Sourdough / Artisan Bread Pre-Order</option>
+                <option value="Event Catering / High-Tea Box">Event Catering / High-Tea Box</option>
+                <option value="Festive Gift Hampers">Festive Gift Hampers</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="date">Preferred Pickup or Delivery Date *</label>
+              <input type="date" id="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="details">Order Specifications *</label>
+              <textarea id="details" rows="4" required placeholder="Mention weight (e.g., 1kg), flavor, eggless preference, delivery address, or message on cake..."></textarea>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%;">Submit Order Inquiry</button>
+            <div id="form-status" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Godavari Crust & Crumb</h3>
+        <p>Artisanal neighborhood bakery serving slow-fermented breads, custom celebration cakes, and specialty South Indian filter coffee.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bakery & Café Menu</a></li>
+          <li><a href="catering.html">Catering & Packages</a></li>
+          <li><a href="contact.html">Contact & Custom Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Our Store</h3>
+        <p>Main Road, Near Clock Tower<br />Bhimavaram, Andhra Pradesh 534201</p>
+        <p>Daily: 7:30 AM – 9:30 PM<br />Phone: +91 98480 12345</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Godavari Crust & Crumb. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

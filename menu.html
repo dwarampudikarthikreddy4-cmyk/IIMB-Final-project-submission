@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu & Products | Godavari Crust & Crumb</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">Godavari <span>Crust & Crumb</span></a>
+      <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="catering.html">Catering & Events</a></li>
+        <li><a href="contact.html">Contact & Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h1>What we are baking</h1>
+      <p>Choose a category below, or wander through the whole counter. Everything is made in our Bhimavaram kitchen.</p>
+    </section>
+
+    <section class="container">
+      <!-- Category Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Items (12)</button>
+        <button class="filter-btn" data-filter="breads">Artisan Breads (3)</button>
+        <button class="filter-btn" data-filter="cakes">Cakes & Desserts (4)</button>
+        <button class="filter-btn" data-filter="savory">Savory Bakes (3)</button>
+        <button class="filter-btn" data-filter="coffee">Café Beverages (2)</button>
+      </div>
+
+      <div class="grid-3">
+        <!-- Breads -->
+        <article class="card menu-item" data-category="breads">
+          <img src="images/sourdough.jpg" alt="Country Sourdough Loaf" />
+          <div class="card-body">
+            <span class="badge">Artisan Bread</span>
+            <div class="card-header">
+              <h3>Country Sourdough Loaf</h3>
+              <span class="price">₹220</span>
+            </div>
+            <p>24-hour fermented natural levain bread with a crisp crust and open, chewy interior.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="breads">
+          <img src="images/multigrain.jpg" alt="Multigrain Seeded Loaf" />
+          <div class="card-body">
+            <span class="badge">Artisan Bread</span>
+            <div class="card-header">
+              <h3>Multigrain Seeded Loaf</h3>
+              <span class="price">₹190</span>
+            </div>
+            <p>Soft whole-wheat sandwich loaf loaded with roasted flax, sunflower, and pumpkin seeds.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="breads">
+          <img src="images/focaccia.jpg" alt="Rosemary Sea Salt Focaccia" />
+          <div class="card-body">
+            <span class="badge">Artisan Bread</span>
+            <div class="card-header">
+              <h3>Rosemary Focaccia</h3>
+              <span class="price">₹180</span>
+            </div>
+            <p>Olive-oil-rich Italian flatbread dimpled with fresh garden rosemary and flaky sea salt.</p>
+          </div>
+        </article>
+
+        <!-- Cakes & Desserts -->
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/truffle-cake.jpg" alt="Belgian Truffle Cake" />
+          <div class="card-body">
+            <span class="badge">Cake (500g)</span>
+            <div class="card-header">
+              <h3>Belgian Truffle Cake</h3>
+              <span class="price">₹850</span>
+            </div>
+            <p>Moist dark cocoa sponge layered with 70% chocolate ganache. Eggless option available.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/berry-cake.jpg" alt="Berry Vanilla Cake" />
+          <div class="card-body">
+            <span class="badge">Cake (500g)</span>
+            <div class="card-header">
+              <h3>Berry Vanilla Cake</h3>
+              <span class="price">₹780</span>
+            </div>
+            <p>Vanilla bean sponge layered with whipped mascarpone cream and house-made berry compote.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/brownie.jpg" alt="Sea Salt Walnut Brownie" />
+          <div class="card-body">
+            <span class="badge">Dessert</span>
+            <div class="card-header">
+              <h3>Sea Salt Walnut Brownie</h3>
+              <span class="price">₹130</span>
+            </div>
+            <p>Crackly-top dark chocolate brownie studded with toasted Kashmir walnuts.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="cakes">
+          <img src="images/cinnamon-roll.jpg" alt="Jaggery Cinnamon Roll" />
+          <div class="card-body">
+            <span class="badge">Sweet Pastry</span>
+            <div class="card-header">
+              <h3>Jaggery Cinnamon Roll</h3>
+              <span class="price">₹150</span>
+            </div>
+            <p>Soft brioche swirl spiced with Ceylon cinnamon and organic Godavari palm jaggery glaze.</p>
+          </div>
+        </article>
+
+        <!-- Savory Bakes -->
+        <article class="card menu-item" data-category="savory">
+          <img src="images/croissant.jpg" alt="Flaky Butter Croissant" />
+          <div class="card-body">
+            <span class="badge">Savory Pastry</span>
+            <div class="card-header">
+              <h3>Flaky Butter Croissant</h3>
+              <span class="price">₹140</span>
+            </div>
+            <p>Classic French laminated pastry baked to a crisp golden brown every morning.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="savory">
+          <img src="images/paneer-puff.jpg" alt="Spiced Paneer Puff" />
+          <div class="card-body">
+            <span class="badge">Local Favorite</span>
+            <div class="card-header">
+              <h3>Spiced Paneer Puff</h3>
+              <span class="price">₹75</span>
+            </div>
+            <p>Flaky all-butter puff pastry filled with roasted malai paneer, bell peppers, and mild spices.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="savory">
+          <img src="images/sandwich.jpg" alt="Basil Pesto Sourdough Melt" />
+          <div class="card-body">
+            <span class="badge">Café Bite</span>
+            <div class="card-header">
+              <h3>Basil Pesto Sourdough Melt</h3>
+              <span class="price">₹210</span>
+            </div>
+            <p>Grilled country sourdough layered with house basil pesto, sun-dried tomatoes, and mozzarella.</p>
+          </div>
+        </article>
+
+        <!-- Coffee -->
+        <article class="card menu-item" data-category="coffee">
+          <img src="images/cappuccino.jpg" alt="Filter Roast Cappuccino" />
+          <div class="card-body">
+            <span class="badge">Hot Coffee</span>
+            <div class="card-header">
+              <h3>Filter Roast Cappuccino</h3>
+              <span class="price">₹130</span>
+            </div>
+            <p>Single-estate Chikmagalur medium-dark roast brewed with velvety steamed farm milk.</p>
+          </div>
+        </article>
+
+        <article class="card menu-item" data-category="coffee">
+          <img src="images/cold-brew.jpg" alt="Iced Jaggery Cold Brew" />
+          <div class="card-body">
+            <span class="badge">Cold Brew</span>
+            <div class="card-header">
+              <h3>Iced Jaggery Cold Brew</h3>
+              <span class="price">₹160</span>
+            </div>
+            <p>18-hour steeped smooth cold brew coffee lightly sweetened with caramelized palm jaggery.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Godavari Crust & Crumb</h3>
+        <p>Artisanal neighborhood bakery serving slow-fermented breads, custom celebration cakes, and specialty South Indian filter coffee.</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="menu.html">Bakery & Café Menu</a></li>
+          <li><a href="catering.html">Catering & Packages</a></li>
+          <li><a href="contact.html">Contact & Custom Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Visit Our Store</h3>
+        <p>Main Road, Near Clock Tower<br />Bhimavaram, Andhra Pradesh 534201</p>
+        <p>Daily: 7:30 AM – 9:30 PM<br />Phone: +91 98480 12345</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Godavari Crust & Crumb. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
